@@ -1,0 +1,14 @@
+{
+  "name": "JVC Retro Player",
+  "short_name": "JVC Player",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05090e",
+  "theme_color": "#070d12",
+  "description": "Classic JVC-inspired offline music player",
+  "icons": []
+}
